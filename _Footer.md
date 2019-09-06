@@ -1,2 +1,1 @@
-### Commands
-### Download and Setup
+**HIKos** is created with the Cosmos Kernel. Cosmos is a easy way to make a nice operating system. Visit Cosmos’s website [here](https://www.gocosmos.org/)
