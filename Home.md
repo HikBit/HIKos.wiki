@@ -3,4 +3,4 @@ HIKos is a very simple operation system, that can open, save and edit files and 
 See all the commands **[here](https://github.com/HikBit/HIKos/wiki/Commands)**
 
 
-First time you boot HIKos you will have to create an user and  and from now of, everytime you starts HIKos you will be askes for username and password. **Safety First!!**
+First time you boot HIKos you will have to create an user. Fill in a weird username and a short password. Next time you boot HIKos you will be asked for username and password. **Safety First!!** If you forgot your password there is only one option: Create a new user!!
