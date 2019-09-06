@@ -1,2 +1,2 @@
 # HIKos
-This operating system is created by HikBit, with Cosmos in C#. HIKos is a very simple os, that can open, save and edit files, . You have create an user 
+This operating system is created by HikBit. HIKos is a very simple os, that can open, save and edit files and do basic commands/tasks such as shutdown, restart, cd, dir and change textcolor. First time you boot HIKos you will have to create an user. After that, everytime you starts HIKos you will be askes for username and password.
