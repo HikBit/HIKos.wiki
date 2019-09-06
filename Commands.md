@@ -9,11 +9,11 @@ HIKos is not a GUI-operating system. Therefor you have to write commands to the 
 
 ### Files/Folders commands
 - **dir** shows a complete list of files and folders in your current directory
-- **cd** change directory. 
+- **cd** change directory.
 - **new file** create a new file with given name in current directory
--**new folder** create a new folder with given name in current directory
--**del** delete a file or folder
--**rename** give a folder or file a new name
+- **new folder** create a new folder with given name in current directory
+- **del** delete a file or folder
+- **rename** give a folder or file a new name
 
 
 
