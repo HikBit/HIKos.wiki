@@ -1,4 +1,3 @@
-# Download and Setup
 ## Download
 There are two ways to download HIKos. The first is to download the whole project and build it yourself and the second is to download the .zip with an .iso image in.
 
